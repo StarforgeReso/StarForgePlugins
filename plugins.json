@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "organization": "StarForgeProtocol",
+  "plugins": [
+    {
+      "id": "starforge_camera_uid_studio",
+      "name": "Camera UID Pull & Place Studio",
+      "version": "2.1.0",
+      "author": "StarForge \u00b7 Spawner Ported from StellarProtocol",
+      "category": "photography",
+      "description": "Spawn ANY player by UID or Name with 100% accurate face, hair, outfit, accessories, and dyes using Stellar's GenModelByLuaSocialData -> CloneModel(ECS) -> Visibility Pass pipeline, plus Click-to-Place, Guild/Friends/Nearby tabs, and clean removal. Hotkey: Alt+U.",
+      "icon": "fa-user-plus",
+      "tags": [
+        "photo",
+        "camera",
+        "uid",
+        "summon",
+        "clone",
+        "posing"
+      ],
+      "enabled_by_default": true,
+      "is_official": true,
+      "repo_url": "https://github.com/StarForgeProtocol/StarForgeCameraUidStudioPlugin"
+    },
+    {
+      "id": "starforge_cloud_outfits",
+      "name": "Custom Outfits Pack (Supabase)",
+      "version": "1.0.0",
+      "author": "StarForge",
+      "category": "appearance",
+      "description": "Opt-in Supabase Custom Outfits install pack. Downloads verified additive custom outfits (zero stock replacements) into standalone Wardrobe slots and syncs 10-slot default dyes. Off by default until enabled.",
+      "icon": "fa-shirt",
+      "tags": [
+        "outfits",
+        "wardrobe",
+        "supabase",
+        "cloud",
+        "dyes",
+        "cosmetics"
+      ],
+      "enabled_by_default": false,
+      "is_official": true,
+      "repo_url": "https://github.com/StarForgeProtocol/StarForgeCloudOutfitsPlugin"
+    },
+    {
+      "id": "starforge_module_locker",
+      "name": "Smart Module Auto-Locker & 6/6/6+ Combo Solver",
+      "version": "3.3.1",
+      "author": "StarForge",
+      "category": "qol",
+      "description": "Endgame DPSDayo/ZDPS-style 5-slot Power Module solver: ALWAYS protects ALL Life Wave & DMG Stack modules + Team Luck +10, Agile +10 & Equipped; finds real 5-slot 6/6/6/6 (with LW6 or DS6), 6/6/6/5, and 6/6/6 (with BOTH LW6+DS6) combos; excludes all 9 dead affixes; exports full combo report.",
+      "icon": "fa-shield-halved",
+      "tags": [
+        "modules",
+        "inventory",
+        "bag",
+        "lock",
+        "dismantle",
+        "combo",
+        "666",
+        "life wave",
+        "dmg stack",
+        "team luck",
+        "qol"
+      ],
+      "enabled_by_default": true,
+      "is_official": true,
+      "repo_url": "https://github.com/StarForgeProtocol/StarForgeModuleLockerPlugin"
+    },
+    {
+      "id": "starforge_perf_guard",
+      "name": "FPS Presets, Memory & Clock Guard",
+      "version": "1.2.0",
+      "author": "StarForge",
+      "category": "qol",
+      "description": "Opt-in 1-click FPS preset switcher (Stock / Low 200+ MaxFPS / Medium / High DLSS / Max Photo) that leaves your in-game graphics untouched until selected, plus non-conflicting high-watermark Lua GC safety guard, Unity clock/timeScale & maxDeltaTime fix, 1-click memory purge, and Stuck Key (Q/F) recovery.",
+      "icon": "fa-gauge-high",
+      "tags": [
+        "performance",
+        "fps",
+        "presets",
+        "memory",
+        "gc",
+        "clock",
+        "stability"
+      ],
+      "enabled_by_default": true,
+      "is_official": true,
+      "repo_url": "https://github.com/StarForgeProtocol/StarForgePerfGuardPlugin"
+    },
+    {
+      "id": "starforge_smart_tab_target",
+      "name": "Smart Tab Targeting",
+      "version": "1.1.0",
+      "author": "StarForge",
+      "category": "combat",
+      "description": "Smart combat Tab targeting: Elite/Boss & Highest-HP priority modes, Focus Target + 3 Assignable Lock-On Slots with wave re-acquire, persistent Priority Mob Pins, Shift+Tab reverse, Ctrl+Tab Elite/Highest-HP snap, and zero idle frame overhead.",
+      "icon": "fa-bullseye",
+      "tags": [
+        "combat",
+        "targeting",
+        "tab",
+        "elite",
+        "boss",
+        "focus",
+        "qol"
+      ],
+      "enabled_by_default": true,
+      "is_official": true,
+      "repo_url": "https://github.com/StarForgeProtocol/StarForgeSmartTabTargetPlugin"
+    },
+    {
+      "id": "stellar_chat_tools",
+      "name": "Chat Tools & Quick Phrases",
+      "version": "3.4.0",
+      "author": "StarForge \u00b7 Ported from StellarProtocol",
+      "category": "social",
+      "description": "Chat timestamps, quick phrase macro buttons, whisper alerts, and channel convenience utilities.",
+      "icon": "fa-comments",
+      "tags": [
+        "chat",
+        "social",
+        "macros",
+        "timestamps",
+        "whisper"
+      ],
+      "enabled_by_default": false,
+      "is_official": true,
+      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_chat_tools"
+    },
+    {
+      "id": "stellar_combat_meter",
+      "name": "Combat Meter & Leader Bar",
+      "version": "3.1.0",
+      "author": "StarForge \u00b7 Ported from StellarProtocol",
+      "category": "combat",
+      "description": "Real-time party DPS/HPS overlay with role colors, encounter tracking, and 1-click leader tools (Ready Check, Pull Timer, Convene, Scene Marks).",
+      "icon": "fa-chart-bar",
+      "tags": [
+        "combat",
+        "dps",
+        "hps",
+        "overlay",
+        "raid",
+        "leader"
+      ],
+      "enabled_by_default": false,
+      "is_official": true,
+      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_combat_meter"
+    },
+    {
+      "id": "stellar_cooldown_bar",
+      "name": "Cooldown & Buff Tracker",
+      "version": "2.4.2",
+      "author": "StarForge \u00b7 Ported from StellarProtocol",
+      "category": "combat",
+      "description": "Tracks your key skill cooldowns, Ultimate charge, Imagine cooldowns, and active self-buff durations with decimal precision.",
+      "icon": "fa-stopwatch",
+      "tags": [
+        "combat",
+        "cooldowns",
+        "buffs",
+        "hud",
+        "rotation"
+      ],
+      "enabled_by_default": false,
+      "is_official": true,
+      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_cooldown_bar"
+    },
+    {
+      "id": "stellar_dungeon_hub",
+      "name": "Dungeon Hub & Fast Confirm",
+      "version": "2.0.0",
+      "author": "StarForge \u00b7 Ported from StellarProtocol",
+      "category": "gameplay",
+      "description": "Full Hero Dungeon & Raid switcher window + F1 quick-cycle actions (Normal/Hard/Master, Unstable Space, all Raids & difficulties, World Boss, direct Solo/Party entry, and Auto-Ready confirmation).",
+      "icon": "fa-dungeon",
+      "tags": [
+        "dungeon",
+        "raid",
+        "hero",
+        "master",
+        "worldboss",
+        "confirm",
+        "qol"
+      ],
+      "enabled_by_default": true,
+      "is_official": true,
+      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_dungeon_hub"
+    },
+    {
+      "id": "stellar_entity_inspector",
+      "name": "Entity & Gear Inspector",
+      "version": "2.5.0",
+      "author": "StarForge \u00b7 Ported from StellarProtocol",
+      "category": "utilities",
+      "description": "Inspect yourself or nearby targets: Ability Score, UID, class/spec, world coordinates, and quick player card lookup.",
+      "icon": "fa-magnifying-glass",
+      "tags": [
+        "inspect",
+        "gear",
+        "player",
+        "uid",
+        "wardrobe"
+      ],
+      "enabled_by_default": false,
+      "is_official": true,
+      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_entity_inspector"
+    },
+    {
+      "id": "stellar_loadout_switcher",
+      "name": "Quick Loadout Switcher",
+      "version": "2.10.0",
+      "author": "StarForge \u00b7 Ported from StellarProtocol",
+      "category": "gameplay",
+      "description": "One-click combat build & talent preset switcher with quick F1 controls and notification feedback.",
+      "icon": "fa-repeat",
+      "tags": [
+        "loadout",
+        "build",
+        "talents",
+        "presets",
+        "hotkeys"
+      ],
+      "enabled_by_default": false,
+      "is_official": true,
+      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_loadout_switcher"
+    },
+    {
+      "id": "stellar_minimal_nameplate",
+      "name": "Minimal Nameplates",
+      "version": "2.3.2",
+      "author": "StarForge \u00b7 Ported from StellarProtocol",
+      "category": "visuals",
+      "description": "Declutter crowded towns and raids by stripping verbose overhead titles & guild tags while keeping clean player names.",
+      "icon": "fa-id-badge",
+      "tags": [
+        "nameplate",
+        "fps",
+        "raid",
+        "clutter",
+        "visuals"
+      ],
+      "enabled_by_default": false,
+      "is_official": true,
+      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_minimal_nameplate"
+    },
+    {
+      "id": "stellar_multitool",
+      "name": "MultiTool QoL Hub",
+      "version": "1.4.0",
+      "author": "StarForge \u00b7 Ported from StellarProtocol",
+      "category": "qol",
+      "description": "Auto-accept party/social invites, auto-close daily monthly card popup, two-column merged Wardrobe tabs, party frame throttle, and instrument mute.",
+      "icon": "fa-toolbox",
+      "tags": [
+        "qol",
+        "party",
+        "wardrobe",
+        "invites",
+        "popup"
+      ],
+      "enabled_by_default": true,
+      "is_official": true,
+      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_multitool"
+    },
+    {
+      "id": "stellar_photo_essentials",
+      "name": "Stellar Photo Studio Essentials",
+      "version": "1.0.0",
+      "author": "StarForge \u00b7 Ported from StellarProtocol",
+      "category": "photography",
+      "description": "Pure-reflection JP/SEA Photo Studio tools: Hide Me, ModelShow Clone/Summon Ghost Visibility Fix, 3-Point MultiLight Studio Lamps, Render Scale SSAA, and Poser Studio (F6) quick launch.",
+      "icon": "fa-puzzle-piece",
+      "tags": [],
+      "enabled_by_default": false,
+      "is_official": true,
+      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_photo_essentials"
+    },
+    {
+      "id": "stellar_raid_manager",
+      "name": "Raid Manager & Pull Timer",
+      "version": "2.9.1",
+      "author": "StarForge \u00b7 Ported from StellarProtocol",
+      "category": "combat",
+      "description": "Enhanced raid pull countdown overlay, boss mechanic warning banners, death recap tracker, and quick party marker tools.",
+      "icon": "fa-skull-crossbones",
+      "tags": [
+        "raid",
+        "countdown",
+        "mechanics",
+        "boss",
+        "markers"
+      ],
+      "enabled_by_default": false,
+      "is_official": true,
+      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_raid_manager"
+    },
+    {
+      "id": "stellar_stat_inspector",
+      "name": "Live Stat Inspector HUD",
+      "version": "2.3.0",
+      "author": "StarForge \u00b7 Ported from StellarProtocol",
+      "category": "combat",
+      "description": "Live telemetry of your real-time Crit, Haste, Mastery, Versatility, Luck, and Attack Power \u2014 updates dynamically with procs & buffs.",
+      "icon": "fa-gauge",
+      "tags": [
+        "stats",
+        "crit",
+        "haste",
+        "mastery",
+        "hud"
+      ],
+      "enabled_by_default": false,
+      "is_official": true,
+      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_stat_inspector"
+    },
+    {
+      "id": "stellar_target_lens",
+      "name": "Target Lens & Cast Bar",
+      "version": "2.0.0",
+      "author": "StarForge \u00b7 Ported from StellarProtocol",
+      "category": "combat",
+      "description": "Enhanced target telemetry showing exact boss HP & percentage, break/stagger bar, shield value, and boss cast alerts.",
+      "icon": "fa-crosshairs",
+      "tags": [
+        "target",
+        "boss",
+        "castbar",
+        "break",
+        "hud"
+      ],
+      "enabled_by_default": false,
+      "is_official": true,
+      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_target_lens"
+    },
+    {
+      "id": "stellar_wardrobe_loadout",
+      "name": "Wardrobe Loadout Switcher",
+      "version": "1.6.0",
+      "author": "StarForge \u00b7 Ported from StellarProtocol",
+      "category": "appearance",
+      "description": "Save unlimited client-side outfit + dye + weapon skin presets and swap between them with 1 click outside Camera Mode.",
+      "icon": "fa-shirt",
+      "tags": [
+        "wardrobe",
+        "outfits",
+        "fashion",
+        "presets",
+        "dyes"
+      ],
+      "enabled_by_default": true,
+      "is_official": true,
+      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_wardrobe_loadout"
+    }
+  ]
+}

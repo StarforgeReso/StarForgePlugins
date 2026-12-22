@@ -1,0 +1,33 @@
+name: Validate StarForge Plugin Catalog
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate plugins.json schema
+        run: |
+          python3 - <<'PY'
+          import json, re
+          from pathlib import Path
+          data = json.loads(Path("plugins.json").read_text(encoding="utf-8"))
+          plugins = data.get("plugins", [])
+          assert isinstance(plugins, list) and len(plugins) > 0
+          seen = set()
+          for p in plugins:
+              pid = p["id"]
+              assert re.fullmatch(r"[a-z0-9_]{3,48}", pid), f"Invalid id: {pid}"
+              assert pid not in seen, f"Duplicate id: {pid}"
+              seen.add(pid)
+              assert p.get("name") and p.get("version") and p.get("repo_url", "").startswith("https://")
+          print(f"Catalog valid: {len(plugins)} plugins")
+          PY
