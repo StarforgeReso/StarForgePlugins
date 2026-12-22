@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "organization": "StarForgeProtocol",
+  "organization": "starforgereso",
   "plugins": [
     {
       "id": "starforge_camera_uid_studio",
@@ -20,7 +20,7 @@
       ],
       "enabled_by_default": true,
       "is_official": true,
-      "repo_url": "https://github.com/StarForgeProtocol/StarForgeCameraUidStudioPlugin"
+      "repo_url": "https://github.com/starforgereso/StarForgeCameraUidStudioPlugin"
     },
     {
       "id": "starforge_cloud_outfits",
@@ -40,7 +40,7 @@
       ],
       "enabled_by_default": false,
       "is_official": true,
-      "repo_url": "https://github.com/StarForgeProtocol/StarForgeCloudOutfitsPlugin"
+      "repo_url": "https://github.com/starforgereso/StarForgeCloudOutfitsPlugin"
     },
     {
       "id": "starforge_module_locker",
@@ -65,7 +65,7 @@
       ],
       "enabled_by_default": true,
       "is_official": true,
-      "repo_url": "https://github.com/StarForgeProtocol/StarForgeModuleLockerPlugin"
+      "repo_url": "https://github.com/starforgereso/StarForgeModuleLockerPlugin"
     },
     {
       "id": "starforge_perf_guard",
@@ -86,7 +86,7 @@
       ],
       "enabled_by_default": true,
       "is_official": true,
-      "repo_url": "https://github.com/StarForgeProtocol/StarForgePerfGuardPlugin"
+      "repo_url": "https://github.com/starforgereso/StarForgePerfGuardPlugin"
     },
     {
       "id": "starforge_smart_tab_target",
@@ -107,7 +107,7 @@
       ],
       "enabled_by_default": true,
       "is_official": true,
-      "repo_url": "https://github.com/StarForgeProtocol/StarForgeSmartTabTargetPlugin"
+      "repo_url": "https://github.com/starforgereso/StarForgeSmartTabTargetPlugin"
     },
     {
       "id": "stellar_chat_tools",
@@ -126,7 +126,7 @@
       ],
       "enabled_by_default": false,
       "is_official": true,
-      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_chat_tools"
+      "repo_url": "https://github.com/starforgereso/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_chat_tools"
     },
     {
       "id": "stellar_combat_meter",
@@ -146,7 +146,7 @@
       ],
       "enabled_by_default": false,
       "is_official": true,
-      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_combat_meter"
+      "repo_url": "https://github.com/starforgereso/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_combat_meter"
     },
     {
       "id": "stellar_cooldown_bar",
@@ -165,7 +165,7 @@
       ],
       "enabled_by_default": false,
       "is_official": true,
-      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_cooldown_bar"
+      "repo_url": "https://github.com/starforgereso/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_cooldown_bar"
     },
     {
       "id": "stellar_dungeon_hub",
@@ -186,7 +186,7 @@
       ],
       "enabled_by_default": true,
       "is_official": true,
-      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_dungeon_hub"
+      "repo_url": "https://github.com/starforgereso/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_dungeon_hub"
     },
     {
       "id": "stellar_entity_inspector",
@@ -205,7 +205,7 @@
       ],
       "enabled_by_default": false,
       "is_official": true,
-      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_entity_inspector"
+      "repo_url": "https://github.com/starforgereso/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_entity_inspector"
     },
     {
       "id": "stellar_loadout_switcher",
@@ -224,7 +224,7 @@
       ],
       "enabled_by_default": false,
       "is_official": true,
-      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_loadout_switcher"
+      "repo_url": "https://github.com/starforgereso/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_loadout_switcher"
     },
     {
       "id": "stellar_minimal_nameplate",
@@ -243,7 +243,7 @@
       ],
       "enabled_by_default": false,
       "is_official": true,
-      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_minimal_nameplate"
+      "repo_url": "https://github.com/starforgereso/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_minimal_nameplate"
     },
     {
       "id": "stellar_multitool",
@@ -262,7 +262,7 @@
       ],
       "enabled_by_default": true,
       "is_official": true,
-      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_multitool"
+      "repo_url": "https://github.com/starforgereso/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_multitool"
     },
     {
       "id": "stellar_photo_essentials",
@@ -275,7 +275,7 @@
       "tags": [],
       "enabled_by_default": false,
       "is_official": true,
-      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_photo_essentials"
+      "repo_url": "https://github.com/starforgereso/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_photo_essentials"
     },
     {
       "id": "stellar_raid_manager",
@@ -294,7 +294,7 @@
       ],
       "enabled_by_default": false,
       "is_official": true,
-      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_raid_manager"
+      "repo_url": "https://github.com/starforgereso/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_raid_manager"
     },
     {
       "id": "stellar_stat_inspector",
@@ -313,7 +313,7 @@
       ],
       "enabled_by_default": false,
       "is_official": true,
-      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_stat_inspector"
+      "repo_url": "https://github.com/starforgereso/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_stat_inspector"
     },
     {
       "id": "stellar_target_lens",
@@ -332,7 +332,7 @@
       ],
       "enabled_by_default": false,
       "is_official": true,
-      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_target_lens"
+      "repo_url": "https://github.com/starforgereso/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_target_lens"
     },
     {
       "id": "stellar_wardrobe_loadout",
@@ -351,7 +351,7 @@
       ],
       "enabled_by_default": true,
       "is_official": true,
-      "repo_url": "https://github.com/StarForgeProtocol/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_wardrobe_loadout"
+      "repo_url": "https://github.com/starforgereso/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/stellar_wardrobe_loadout"
     }
   ]
 }
