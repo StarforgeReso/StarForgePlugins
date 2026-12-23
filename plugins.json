@@ -5,6 +5,35 @@
   "stellar_catalog_repo": "https://github.com/StellarProtocol/StellarResonancePlugins",
   "plugins": [
     {
+      "id": "starforge_emote_sync",
+      "name": "All-Emote Unlocker & Cloud Sync",
+      "version": "1.0.0",
+      "author": "StarForge",
+      "category": "social",
+      "description": "Unlock all vanilla & standalone custom emotes (99001+) outside Camera Mode (100% client-side, zero unowned server RPCs) and sync them live to nearby players running StarForge via Supabase — no sidecar needed. Hotkey: Alt+E.",
+      "icon": "fa-face-smile",
+      "tags": [
+        "emotes",
+        "dances",
+        "unlock",
+        "supabase",
+        "multiplayer",
+        "sync",
+        "social"
+      ],
+      "runtime": "starforge_lua",
+      "enabled_by_default": true,
+      "is_official": true,
+      "entrypoint": "main.lua",
+      "files": [
+        "main.lua",
+        "plugin.json"
+      ],
+      "raw_base_url": "https://raw.githubusercontent.com/StarforgeReso/starforge-studio/main/runtime/packs/starforge_unified/Lua/plugins/starforge_emote_sync",
+      "repo_url": "https://github.com/StarforgeReso/starforge-studio/tree/main/runtime/packs/starforge_unified/Lua/plugins/starforge_emote_sync",
+      "stellar_equivalent": null
+    },
+    {
       "id": "starforge_camera_uid_studio",
       "name": "Camera UID Pull & Place Studio",
       "version": "2.1.0",
